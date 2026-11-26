@@ -1,0 +1,151 @@
+{
+  "_note": "FIXTURE — contoh data aksi mod QOL untuk demo UI. Di dalam game, daftar ini datang dari mod RimWorld 'QoL Control Console' (lihat mod/Source/ControlConsoleMod.cs).",
+  "categories": [
+    { "id": "waktu", "name": "Waktu" },
+    { "id": "sumber-daya", "name": "Sumber Daya" },
+    { "id": "kesehatan", "name": "Kesehatan" },
+    { "id": "debug", "name": "Debug Koloni" }
+  ],
+  "actions": [
+    {
+      "id": "god-mode",
+      "category": "waktu",
+      "type": "toggle",
+      "name": "God Mode",
+      "desc": "Kolonist dan hewan pemain tidak menerima luka permanen.",
+      "effect": "Semua damage terhadap pawn pemain dibatalkan sebelum diterapkan. Struktur bangunan tetap rusak.",
+      "hotkey": "G",
+      "defaultOn": false
+    },
+    {
+      "id": "instant-research",
+      "category": "waktu",
+      "type": "toggle",
+      "name": "Instant Research",
+      "desc": "Proyek riset aktif selesai dalam satu tick penelitian.",
+      "effect": "Setiap poin penelitian yang masuk langsung melengkapi seluruh biaya proyek.",
+      "hotkey": "R",
+      "defaultOn": false
+    },
+    {
+      "id": "fast-construction",
+      "category": "waktu",
+      "type": "toggle",
+      "name": "Konstruksi Kilat",
+      "desc": "Rangka bangunan selesai dibangun seketika.",
+      "effect": "workLeft setiap Frame milik pemain dipaksa 0, bangunan langsung jadi tanpa material hilang dua kali.",
+      "hotkey": "C",
+      "defaultOn": false
+    },
+    {
+      "id": "time-boost",
+      "category": "waktu",
+      "type": "action",
+      "name": "Kecepatan Ekstra 4x",
+      "desc": "Tambah kecepatan luar biasa di atas 3x bawaan game.",
+      "effect": "Menekan tombol lagi mengembalikan ke 1x. Siklus: 1x → 2x → 3x → 4x → 1x.",
+      "hotkey": "T",
+      "defaultOn": false
+    },
+    {
+      "id": "spawn-steel",
+      "category": "sumber-daya",
+      "type": "action",
+      "name": "Spawn +500 Baja",
+      "desc": "Jatuhkan 500 baja di dekat ikon pembayaran.",
+      "effect": "Muncul sebagai dropped resources pemain, langsung bisa dipungut hauler.",
+      "hotkey": "1",
+      "defaultOn": false
+    },
+    {
+      "id": "spawn-gold",
+      "category": "sumber-daya",
+      "type": "action",
+      "name": "Spawn +500 Emas",
+      "desc": "Jatuhkan 500 emas untuk bayar karavan dan penawaran dagang.",
+      "effect": "Muncul sebagai dropped resources pemain di sekitar pusat koloni.",
+      "hotkey": "2",
+      "defaultOn": false
+    },
+    {
+      "id": "spawn-components",
+      "category": "sumber-daya",
+      "type": "action",
+      "name": "Spawn +200 Komponen",
+      "desc": "Jatuhkan 200 komponen — habis untuk power dan mekanoid.",
+      "effect": "Muncul sebagai dropped resources pemain, bisa dipungut tanpa karavan.",
+      "hotkey": "3",
+      "defaultOn": false
+    },
+    {
+      "id": "call-trade-ship",
+      "category": "sumber-daya",
+      "type": "action",
+      "name": "Panggil Kapal Dagang",
+      "desc": "Ship trader mendarat dalam 60 tick, jeda orbit dilewati.",
+      "effect": "Kapal dagang acak (termasuk exotic goods) mendarat di beacon terdekat.",
+      "hotkey": "4",
+      "defaultOn": false
+    },
+    {
+      "id": "no-mental-break",
+      "category": "kesehatan",
+      "type": "toggle",
+      "name": "Anti Mental Break",
+      "desc": "Kolonist pemain tidak pernah masuk mental break.",
+      "effect": "MentalStateStarter.StartMentalState dibatalkan untuk pawn pemain. Mood tetap tercatat di tab Needs.",
+      "hotkey": "M",
+      "defaultOn": false
+    },
+    {
+      "id": "heal-all",
+      "category": "kesehatan",
+      "type": "action",
+      "name": "Sembuhkan Semua",
+      "desc": "Luka, penyakit dan scar semua kolonist hilang seketika.",
+      "effect": "Semua Hediff bertipe Injury/Severity dihapus, kapasitas gerak dikembalikan penuh.",
+      "hotkey": "H",
+      "defaultOn": false
+    },
+    {
+      "id": "instant-tend",
+      "category": "kesehatan",
+      "type": "toggle",
+      "name": "Perawatan Instan",
+      "desc": "Dokter menyelesaikan perawatan tanpa waktu kerja.",
+      "effect": "Tend kapan pun langsung 100% kualitas, obat tetap terpakai satu unit.",
+      "hotkey": "P",
+      "defaultOn": false
+    },
+    {
+      "id": "reveal-map",
+      "category": "debug",
+      "type": "action",
+      "name": "Singkap Peta",
+      "desc": "Seluruh peta dan semua gua langsung terlihat.",
+      "effect": "FogOfWar dan fog of discovery dihapus, tetapi enemy spawn tetap normal.",
+      "hotkey": "X",
+      "defaultOn": false
+    },
+    {
+      "id": "banish-raiders",
+      "category": "debug",
+      "type": "action",
+      "name": "Usir Raider Saat Ini",
+      "desc": "Semua raider di peta kabur dan raid berakhir.",
+      "effect": "Pawn hostile dikirim mental break flee lalu keluar peta; drop pod raid langsung berakhir.",
+      "hotkey": "K",
+      "defaultOn": false
+    },
+    {
+      "id": "freeze-needs",
+      "category": "debug",
+      "type": "toggle",
+      "name": "Bekukan Kebutuhan",
+      "desc": "Tidur, lapar dan rekreasi tidak pernah turun.",
+      "effect": "Decay semua Need pemain dihentikan; kolonist tetap bekerja tanpa melelahkan diri.",
+      "hotkey": "N",
+      "defaultOn": false
+    }
+  ]
+}

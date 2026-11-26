@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Keyed>
+  <QoLConsole_PanelTitle>Panel Kontrol QOL</QoLConsole_PanelTitle>
+  <QoLConsole_CategoryTime>Waktu</QoLConsole_CategoryTime>
+  <QoLConsole_CategoryResources>Sumber Daya</QoLConsole_CategoryResources>
+  <QoLConsole_CategoryHealth>Kesehatan</QoLConsole_CategoryHealth>
+  <QoLConsole_CategoryDebug>Debug Koloni</QoLConsole_CategoryDebug>
+  <QoLConsole_StatusOn>ON</QoLConsole_StatusOn>
+  <QoLConsole_StatusOff>OFF</QoLConsole_StatusOff>
+  <QoLConsole_ToggleSuffix>_ONOFF</QoLConsole_ToggleSuffix>
+  <QoLConsole_RanAction>{0} dijalankan</QoLConsole_RanAction>
+  <QoLConsole_SettingOpenPanel>Buka panel kontrol</QoLConsole_SettingOpenPanel>
+  <QoLConsole_SettingGodMode>God Mode</QoLConsole_SettingGodMode>
+  <QoLConsole_SettingGodModeTip>Semua damage terhadap pawn pemain dibatalkan sebelum diterapkan.</QoLConsole_SettingGodModeTip>
+  <QoLConsole_SettingInstantResearch>Instant Research</QoLConsole_SettingInstantResearch>
+  <QoLConsole_SettingInstantResearchTip>Setiap poin penelitian langsung melengkapi seluruh biaya proyek.</QoLConsole_SettingInstantResearchTip>
+  <QoLConsole_SettingFastConstruction>Konstruksi Kilat</QoLConsole_SettingFastConstruction>
+  <QoLConsole_SettingFastConstructionTip>Rangka bangunan pemain selesai seketika.</QoLConsole_SettingFastConstructionTip>
+  <QoLConsole_SettingNoMentalBreak>Anti Mental Break</QoLConsole_SettingNoMentalBreak>
+  <QoLConsole_SettingNoMentalBreakTip>Kolonist pemain tidak pernah masuk mental break.</QoLConsole_SettingNoMentalBreakTip>
+  <QoLConsole_SettingInstantTend>Perawatan Instan</QoLConsole_SettingInstantTend>
+  <QoLConsole_SettingInstantTendTip>Perawatan medis selesai 100% seketika.</QoLConsole_SettingInstantTendTip>
+  <QoLConsole_SettingFreezeNeeds>Bekukan Kebutuhan</QoLConsole_SettingFreezeNeeds>
+  <QoLConsole_SettingFreezeNeedsTip>Tidur, lapar dan rekreasi tidak pernah turun.</QoLConsole_SettingFreezeNeedsTip>
+  <QoLConsole_SettingCategoryCheat>Cheat</QoLConsole_SettingCategoryCheat>
+  <QoLConsole_SettingCategoryQol>QOL</QoLConsole_SettingCategoryQol>
+  <QoLConsole_HealAllDone>Semua kolonist disembuhkan</QoLConsole_HealAllDone>
+  <QoLConsole_SpawnDone>{0} x{1} dijatuhkan dekat koloni</QoLConsole_SpawnDone>
+  <QoLConsole_RevealDone>Peta disingkap penuh</QoLConsole_RevealDone>
+  <QoLConsole_BanishDone>Raider diusir dari peta</QoLConsole_BanishDone>
+  <QoLConsole_TradeShipCalled>Kapal dagang dipanggil</QoLConsole_TradeShipCalled>
+</Keyed>

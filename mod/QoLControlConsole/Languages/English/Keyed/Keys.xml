@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Keyed>
+  <QoLConsole_PanelTitle>QoL Control Panel</QoLConsole_PanelTitle>
+  <QoLConsole_CategoryTime>Time</QoLConsole_CategoryTime>
+  <QoLConsole_CategoryResources>Resources</QoLConsole_CategoryResources>
+  <QoLConsole_CategoryHealth>Health</QoLConsole_CategoryHealth>
+  <QoLConsole_CategoryDebug>Colony Debug</QoLConsole_CategoryDebug>
+  <QoLConsole_StatusOn>ON</QoLConsole_StatusOn>
+  <QoLConsole_StatusOff>OFF</QoLConsole_StatusOff>
+  <QoLConsole_ToggleSuffix>_ONOFF</QoLConsole_ToggleSuffix>
+  <QoLConsole_RanAction>{0} executed</QoLConsole_RanAction>
+  <QoLConsole_SettingOpenPanel>Open control panel</QoLConsole_SettingOpenPanel>
+  <QoLConsole_SettingGodMode>God Mode</QoLConsole_SettingGodMode>
+  <QoLConsole_SettingGodModeTip>All damage to player pawns is cancelled before it is applied.</QoLConsole_SettingGodModeTip>
+  <QoLConsole_SettingInstantResearch>Instant Research</QoLConsole_SettingInstantResearch>
+  <QoLConsole_SettingInstantResearchTip>Every research point instantly completes the whole project cost.</QoLConsole_SettingInstantResearchTip>
+  <QoLConsole_SettingFastConstruction>Fast Construction</QoLConsole_SettingFastConstruction>
+  <QoLConsole_SettingFastConstructionTip>Player building frames finish instantly.</QoLConsole_SettingFastConstructionTip>
+  <QoLConsole_SettingNoMentalBreak>No Mental Break</QoLConsole_SettingNoMentalBreak>
+  <QoLConsole_SettingNoMentalBreakTip>Player colonists never enter a mental break.</QoLConsole_SettingNoMentalBreakTip>
+  <QoLConsole_SettingInstantTend>Instant Tend</QoLConsole_SettingInstantTend>
+  <QoLConsole_SettingInstantTendTip>Medical tending finishes instantly at 100% quality.</QoLConsole_SettingInstantTendTip>
+  <QoLConsole_SettingFreezeNeeds>Freeze Needs</QoLConsole_SettingFreezeNeeds>
+  <QoLConsole_SettingFreezeNeedsTip>Rest, hunger and recreation never decay.</QoLConsole_SettingFreezeNeedsTip>
+  <QoLConsole_SettingCategoryCheat>Cheats</QoLConsole_SettingCategoryCheat>
+  <QoLConsole_SettingCategoryQol>QOL</QoLConsole_SettingCategoryQol>
+  <QoLConsole_HealAllDone>All colonists healed</QoLConsole_HealAllDone>
+  <QoLConsole_SpawnDone>{0} x{1} dropped near the colony</QoLConsole_SpawnDone>
+  <QoLConsole_RevealDone>Map fully revealed</QoLConsole_RevealDone>
+  <QoLConsole_BanishDone>Raiders banished from the map</QoLConsole_BanishDone>
+  <QoLConsole_TradeShipCalled>Trade ship called</QoLConsole_TradeShipCalled>
+</Keyed>

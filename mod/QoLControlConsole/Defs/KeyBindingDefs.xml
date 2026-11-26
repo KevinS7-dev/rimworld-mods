@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Hotkeys shown in the control panel; rebindable in Options > Keyboard -->
+  <KeyBindingDef>
+    <defName>QoLConsole_OpenPanel</defName>
+    <label>buka panel kontrol QOL</label>
+    <category>QoL Console</category>
+    <defaultKeyCodeA>F10</defaultKeyCodeA>
+  </KeyBindingDef>
+
+  <KeyBindingDef>
+    <defName>QoLConsole_ToggleGodMode</defName>
+    <label>toggle God Mode</label>
+    <category>QoL Console</category>
+    <defaultKeyCodeA>G</defaultKeyCodeA>
+  </KeyBindingDef>
+
+  <KeyBindingDef>
+    <defName>QoLConsole_ToggleInstantResearch</defName>
+    <label>toggle Instant Research</label>
+    <category>QoL Console</category>
+    <defaultKeyCodeA>R</defaultKeyCodeA>
+  </KeyBindingDef>
+
+  <KeyBindingDef>
+    <defName>QoLConsole_ToggleFastConstruction</defName>
+    <label>toggle Konstruksi Kilat</label>
+    <category>QoL Console</category>
+    <defaultKeyCodeA>C</defaultKeyCodeA>
+  </KeyBindingDef>
+
+  <KeyBindingDef>
+    <defName>QoLConsole_ToggleNoMentalBreak</defName>
+    <label>toggle Anti Mental Break</label>
+    <category>QoL Console</category>
+    <defaultKeyCodeA>M</defaultKeyCodeA>
+  </KeyBindingDef>
+
+  <KeyBindingDef>
+    <defName>QoLConsole_HealAll</defName>
+    <label>sembuhkan semua kolonist</label>
+    <category>QoL Console</category>
+    <defaultKeyCodeA>H</defaultKeyCodeA>
+  </KeyBindingDef>
+
+  <KeyBindingDef>
+    <defName>QoLConsole_SpawnResource</defName>
+    <label>spawn paket sumber daya (500 baja / 500 emas / 200 komponen)</label>
+    <category>QoL Console</category>
+    <defaultKeyCodeA>1</defaultKeyCodeA>
+  </KeyBindingDef>
+
+  <KeyBindingDef>
+    <defName>QoLConsole_RevealMap</defName>
+    <label>singkap peta</label>
+    <category>QoL Console</category>
+    <defaultKeyCodeA>X</defaultKeyCodeA>
+  </KeyBindingDef>
+</Defs>

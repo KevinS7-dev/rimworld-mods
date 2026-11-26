@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QoL Control Console — Panel Mod RimWorld</title>
+  <meta name="description" content="Panel kontrol cheat & QOL untuk mod RimWorld: God Mode, Instant Research, Spawn Resource, dengan status on/off dan hotkey yang jelas." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#panels">Langsung ke panel kontrol</a>
+
+  <header class="topbar">
+    <div class="topbar__brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-name">RIMWORLD // QOL CONSOLE</span>
+      <span class="brand-version">v1.0.0</span>
+    </div>
+    <form class="search" id="search-form" role="search">
+      <label class="search__icon" for="search-input" aria-hidden="true">/</label>
+      <input
+        id="search-input"
+        class="search__input"
+        type="search"
+        placeholder="Cari aksi… (mis. god mode)"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <kbd class="search__kbd" aria-hidden="true">/</kbd>
+    </form>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">QUALITY OF LIFE MOD</p>
+      <h1 class="hero__title">Semua kontrol koloni,<br />satu panel</h1>
+      <p class="hero__body">
+        Menu cheat dan QOL tersusun per kategori: waktu, sumber daya, kesehatan, dan debug
+        koloni. Setiap toggle menampilkan status dan efeknya secara eksplisit, dengan hotkey
+        terlihat untuk aksi favorit.
+      </p>
+      <button class="btn btn--primary" id="cta-open" type="button">Buka Panel Kontrol</button>
+      <dl class="hero__stats" aria-label="Ringkasan mod">
+        <div><dt>Aksi terpasang</dt><dd id="stat-total">—</dd></div>
+        <div><dt>Hotkey aktif</dt><dd id="stat-hotkeys">—</dd></div>
+        <div><dt>Versi game</dt><dd>RW 1.5 / 1.6</dd></div>
+      </dl>
+    </section>
+
+    <section id="panels" class="panels" aria-label="Panel kontrol">
+      <div class="skeleton-grid" id="skeleton" aria-hidden="true">
+        <div class="skel-panel"></div>
+        <div class="skel-panel"></div>
+      </div>
+
+      <div class="state state--error" id="error-state" hidden>
+        <p class="state__title">Panel gagal dimuat</p>
+        <p class="state__body">
+          Definisi aksi tidak bisa dibaca dari <code>fixtures/actions.json</code>.
+          <span id="error-detail"></span>
+        </p>
+        <button class="btn" id="retry-btn" type="button">Coba Lagi</button>
+      </div>
+
+      <div class="state state--empty" id="empty-state" hidden>
+        <p class="state__title">Tidak ada aksi yang cocok</p>
+        <p class="state__body">Tidak ada cheat untuk pencarian <strong id="empty-query"></strong>.</p>
+        <button class="btn" id="clear-search" type="button">Hapus pencarian</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="console-log" aria-live="polite">
+    <span class="console-log__prompt" aria-hidden="true">&gt;</span>
+    <span class="console-log__line" id="log-line">Console siap. Muat definisi aksi…</span>
+    <span class="console-log__clock" id="log-clock">--:--:--</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

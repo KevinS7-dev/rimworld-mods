@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <name>QoL Control Console</name>
+  <author>Koloni Studio</author>
+  <packageId>KoloniStudio.QoLControlConsole</packageId>
+  <supportedVersions>
+    <li>1.5</li>
+    <li>1.6</li>
+  </supportedVersions>
+  <modVersion>1.0.0</modVersion>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+  <description><![CDATA[
+    Panel kontrol cheat dan QOL untuk RimWorld, disusun per kategori:
+    - Waktu: God Mode, Instant Research, Konstruksi Kilat, Kecepatan Ekstra 4x
+    - Sumber Daya: Spawn Baja/Emas/Komponen, Panggil Kapal Dagang
+    - Kesehatan: Anti Mental Break, Sembuhkan Semua, Perawatan Instan
+    - Debug Koloni: Singkap Peta, Usir Raider, Bekukan Kebutuhan
+
+    Semua toggle punya status ON/OFF yang eksplisit, tooltip efek, dan
+    hotkey yang bisa diubah di menu Options > Keyboard. Buka panel lewat
+    tombol di Options atau hotkey default.
+
+    Dibutuhkan: Harmony (https://github.com/pardeike/HarmonyRimWorld).
+  ]]></description>
+</Package>
